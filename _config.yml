@@ -159,6 +159,7 @@ exclude:
   - bin
   - Gemfile
   - Gemfile.lock
+  - new_add
   - vendor
 keep_files:
   - CNAME

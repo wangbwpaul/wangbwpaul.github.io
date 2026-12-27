@@ -56,6 +56,7 @@ nav_order: 5
 
 <nav class="publications-toc-sidebar">
   <ul>
+    <li><a href="#fall-2026">Fall 2026</a></li>
     <li><a href="#ba-2026-spring">Spring 2026</a></li>
     <li><a href="#ma-2025-fall">Fall 2025</a></li>
     <li><a href="#ba-2025-spring">Spring 2025</a></li>
@@ -69,7 +70,29 @@ nav_order: 5
 
 <div class="row">
     <div class="col-6 mx-auto mt-3 mt-md-0">
-        {% include figure.html path="assets/img/poster.png" title="poster" class="img-fluid rounded z-depth-1" %}
+        {% include figure.html path="assets/img/poster.png" title="poster" class="img-fluid rounded z-depth-1" zoomable=true %}
+    </div>
+</div>
+
+<h1 id="fall-2026">Students’ Posters Fall 2026</h1>
+
+<div class="row">
+    <div class="col-sm mt-3 mt-md-0">
+        {% include figure.html path="assets/img/posters/2026fall/01.jpg" alt="Reading Between the Fragments: Reconstruction of Memory in Theresa Hak Kyung Cha’s Dictee" class="img-fluid rounded z-depth-1" zoomable=true %}
+        {% include figure.html path="assets/img/posters/2026fall/02.jpg" alt="The Cross-Over of Modern Dance and Poetry" class="img-fluid rounded z-depth-1" zoomable=true %}
+        {% include figure.html path="assets/img/posters/2026fall/03.jpg" alt="Panel to Screen to Controller: The Intermediality of Invincible" class="img-fluid rounded z-depth-1" zoomable=true %}
+        {% include figure.html path="assets/img/posters/2026fall/04.jpg" alt="The Visibility of Representational Incompleteness across Media" class="img-fluid rounded z-depth-1" zoomable=true %}
+    </div>
+    <div class="col-sm mt-3 mt-md-0">
+        {% include figure.html path="assets/img/posters/2026fall/05.jpg" alt="Activating the Reflexive Potential of Ekphrastic Transformation: Artistic Agency in David Dabydeen’s Turner" class="img-fluid rounded z-depth-1" zoomable=true %}
+        {% include figure.html path="assets/img/posters/2026fall/06.jpg" alt="Reversing Representation: Intermedial References to Painting in The Picture of Dorian Gray" class="img-fluid rounded z-depth-1" zoomable=true %}
+        {% include figure.html path="assets/img/posters/2026fall/07.jpg" alt="Beyond the Archive: Medial Credibility in A. S. Byatt’s Possession" class="img-fluid rounded z-depth-1" zoomable=true %}
+    </div>
+    <div class="col-sm mt-3 mt-md-0">
+        {% include figure.html path="assets/img/posters/2026fall/08.jpg" alt="Chromatic Spatiality: The Painterly, the Photographic and the Cinematic as Intermedial Concepts" class="img-fluid rounded z-depth-1" zoomable=true %}
+        {% include figure.html path="assets/img/posters/2026fall/09.jpg" alt="Staging Desire: Medial Transposition in Green Snake" class="img-fluid rounded z-depth-1" zoomable=true %}
+        {% include figure.html path="assets/img/posters/2026fall/10.jpg" alt="The Unreliable Observer: Image–Text Relations in The Backyard Bird Chronicles" class="img-fluid rounded z-depth-1" zoomable=true %}
+        {% include figure.html path="assets/img/posters/2026fall/11.jpg" alt="Hearing Color: The Operatic Recitative in Toni Morrison’s Recitatif" class="img-fluid rounded z-depth-1" zoomable=true %}
     </div>
 </div>
 
@@ -77,26 +100,26 @@ nav_order: 5
 
 <div class="row">
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.html path="assets/img/posters/ba2026spring/第 1 页.jpeg" class="img-fluid rounded z-depth-1" %}
-        {% include figure.html path="assets/img/posters/ba2026spring/第 4 页.jpeg" class="img-fluid rounded z-depth-1" %}
-        {% include figure.html path="assets/img/posters/ba2026spring/第 7 页.jpeg" class="img-fluid rounded z-depth-1" %}
-        {% include figure.html path="assets/img/posters/ba2026spring/第 10 页.jpeg" class="img-fluid rounded z-depth-1" %}
-        {% include figure.html path="assets/img/posters/ba2026spring/第 13 页.jpeg" class="img-fluid rounded z-depth-1" %}
-        {% include figure.html path="assets/img/posters/ba2026spring/第 16 页.jpeg" class="img-fluid rounded z-depth-1" %}
+        {% include figure.html path="assets/img/posters/ba2026spring/第 1 页.jpeg" class="img-fluid rounded z-depth-1" zoomable=true %}
+        {% include figure.html path="assets/img/posters/ba2026spring/第 4 页.jpeg" class="img-fluid rounded z-depth-1" zoomable=true %}
+        {% include figure.html path="assets/img/posters/ba2026spring/第 7 页.jpeg" class="img-fluid rounded z-depth-1" zoomable=true %}
+        {% include figure.html path="assets/img/posters/ba2026spring/第 10 页.jpeg" class="img-fluid rounded z-depth-1" zoomable=true %}
+        {% include figure.html path="assets/img/posters/ba2026spring/第 13 页.jpeg" class="img-fluid rounded z-depth-1" zoomable=true %}
+        {% include figure.html path="assets/img/posters/ba2026spring/第 16 页.jpeg" class="img-fluid rounded z-depth-1" zoomable=true %}
     </div>
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.html path="assets/img/posters/ba2026spring/第 2 页.jpeg" class="img-fluid rounded z-depth-1" %}
-        {% include figure.html path="assets/img/posters/ba2026spring/第 5 页.jpeg" class="img-fluid rounded z-depth-1" %}
-        {% include figure.html path="assets/img/posters/ba2026spring/第 8 页.jpeg" class="img-fluid rounded z-depth-1" %}
-        {% include figure.html path="assets/img/posters/ba2026spring/第 11 页.jpeg" class="img-fluid rounded z-depth-1" %}
-        {% include figure.html path="assets/img/posters/ba2026spring/第 14 页.jpeg" class="img-fluid rounded z-depth-1" %}
+        {% include figure.html path="assets/img/posters/ba2026spring/第 2 页.jpeg" class="img-fluid rounded z-depth-1" zoomable=true %}
+        {% include figure.html path="assets/img/posters/ba2026spring/第 5 页.jpeg" class="img-fluid rounded z-depth-1" zoomable=true %}
+        {% include figure.html path="assets/img/posters/ba2026spring/第 8 页.jpeg" class="img-fluid rounded z-depth-1" zoomable=true %}
+        {% include figure.html path="assets/img/posters/ba2026spring/第 11 页.jpeg" class="img-fluid rounded z-depth-1" zoomable=true %}
+        {% include figure.html path="assets/img/posters/ba2026spring/第 14 页.jpeg" class="img-fluid rounded z-depth-1" zoomable=true %}
     </div>
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.html path="assets/img/posters/ba2026spring/第 3 页.jpeg" class="img-fluid rounded z-depth-1" %}
-        {% include figure.html path="assets/img/posters/ba2026spring/第 6 页.jpeg" class="img-fluid rounded z-depth-1" %}
-        {% include figure.html path="assets/img/posters/ba2026spring/第 9 页.jpeg" class="img-fluid rounded z-depth-1" %}
-        {% include figure.html path="assets/img/posters/ba2026spring/第 12 页.jpeg" class="img-fluid rounded z-depth-1" %}
-        {% include figure.html path="assets/img/posters/ba2026spring/第 15 页.jpeg" class="img-fluid rounded z-depth-1" %}
+        {% include figure.html path="assets/img/posters/ba2026spring/第 3 页.jpeg" class="img-fluid rounded z-depth-1" zoomable=true %}
+        {% include figure.html path="assets/img/posters/ba2026spring/第 6 页.jpeg" class="img-fluid rounded z-depth-1" zoomable=true %}
+        {% include figure.html path="assets/img/posters/ba2026spring/第 9 页.jpeg" class="img-fluid rounded z-depth-1" zoomable=true %}
+        {% include figure.html path="assets/img/posters/ba2026spring/第 12 页.jpeg" class="img-fluid rounded z-depth-1" zoomable=true %}
+        {% include figure.html path="assets/img/posters/ba2026spring/第 15 页.jpeg" class="img-fluid rounded z-depth-1" zoomable=true %}
     </div>
 </div>
 
@@ -104,16 +127,16 @@ nav_order: 5
 
 <div class="row">
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.html path="assets/img/posters/ma2025fall/刘若童.jpeg" class="img-fluid rounded z-depth-1" %}
-        {% include figure.html path="assets/img/posters/ma2025fall/李玥.jpeg" class="img-fluid rounded z-depth-1" %}
+        {% include figure.html path="assets/img/posters/ma2025fall/刘若童.jpeg" class="img-fluid rounded z-depth-1" zoomable=true %}
+        {% include figure.html path="assets/img/posters/ma2025fall/李玥.jpeg" class="img-fluid rounded z-depth-1" zoomable=true %}
     </div>
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.html path="assets/img/posters/ma2025fall/彭绮娴.jpeg" class="img-fluid rounded z-depth-1" %}
-        {% include figure.html path="assets/img/posters/ma2025fall/欧阳心怡.jpeg" class="img-fluid rounded z-depth-1" %}
+        {% include figure.html path="assets/img/posters/ma2025fall/彭绮娴.jpeg" class="img-fluid rounded z-depth-1" zoomable=true %}
+        {% include figure.html path="assets/img/posters/ma2025fall/欧阳心怡.jpeg" class="img-fluid rounded z-depth-1" zoomable=true %}
     </div>
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.html path="assets/img/posters/ma2025fall/朱征宇.jpeg" class="img-fluid rounded z-depth-1" %}
-        {% include figure.html path="assets/img/posters/ma2025fall/邱滢佳.jpeg" class="img-fluid rounded z-depth-1" %}
+        {% include figure.html path="assets/img/posters/ma2025fall/朱征宇.jpeg" class="img-fluid rounded z-depth-1" zoomable=true %}
+        {% include figure.html path="assets/img/posters/ma2025fall/邱滢佳.jpeg" class="img-fluid rounded z-depth-1" zoomable=true %}
     </div>
 </div>
 
@@ -121,19 +144,19 @@ nav_order: 5
 
 <div class="row">
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.html path="assets/img/posters/ba2025spring/YITHING CHUM.jpeg" class="img-fluid rounded z-depth-1" %}
-        {% include figure.html path="assets/img/posters/ba2025spring/唐陈玥.jpeg" class="img-fluid rounded z-depth-1" %}
-        {% include figure.html path="assets/img/posters/ba2025spring/金珮旋.jpeg" class="img-fluid rounded z-depth-1" %}
+        {% include figure.html path="assets/img/posters/ba2025spring/YITHING CHUM.jpeg" class="img-fluid rounded z-depth-1" zoomable=true %}
+        {% include figure.html path="assets/img/posters/ba2025spring/唐陈玥.jpeg" class="img-fluid rounded z-depth-1" zoomable=true %}
+        {% include figure.html path="assets/img/posters/ba2025spring/金珮旋.jpeg" class="img-fluid rounded z-depth-1" zoomable=true %}
     </div>
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.html path="assets/img/posters/ba2025spring/吴佳怡.jpeg" class="img-fluid rounded z-depth-1" %}
-        {% include figure.html path="assets/img/posters/ba2025spring/孙晗钰.jpeg" class="img-fluid rounded z-depth-1" %}
-        {% include figure.html path="assets/img/posters/ba2025spring/陈正旸.jpeg" class="img-fluid rounded z-depth-1" %}
+        {% include figure.html path="assets/img/posters/ba2025spring/吴佳怡.jpeg" class="img-fluid rounded z-depth-1" zoomable=true %}
+        {% include figure.html path="assets/img/posters/ba2025spring/孙晗钰.jpeg" class="img-fluid rounded z-depth-1" zoomable=true %}
+        {% include figure.html path="assets/img/posters/ba2025spring/陈正旸.jpeg" class="img-fluid rounded z-depth-1" zoomable=true %}
     </div>
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.html path="assets/img/posters/ba2025spring/周夏印.jpeg" class="img-fluid rounded z-depth-1" %}
-        {% include figure.html path="assets/img/posters/ba2025spring/田沛灵.jpeg" class="img-fluid rounded z-depth-1" %}
-        {% include figure.html path="assets/img/posters/ba2025spring/顾天童.jpeg" class="img-fluid rounded z-depth-1" %}
+        {% include figure.html path="assets/img/posters/ba2025spring/周夏印.jpeg" class="img-fluid rounded z-depth-1" zoomable=true %}
+        {% include figure.html path="assets/img/posters/ba2025spring/田沛灵.jpeg" class="img-fluid rounded z-depth-1" zoomable=true %}
+        {% include figure.html path="assets/img/posters/ba2025spring/顾天童.jpeg" class="img-fluid rounded z-depth-1" zoomable=true %}
     </div>
 </div>
 
@@ -141,23 +164,23 @@ nav_order: 5
 
 <div class="row">
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.html path="assets/img/龚韵涵.jpg" title="Yunhan Gong" class="img-fluid rounded z-depth-1" %}
-        {% include figure.html path="assets/img/杭怡曼.jpg" title="杭怡曼" class="img-fluid rounded z-depth-1" %}
-        {% include figure.html path="assets/img/杨子芊.jpg" title="Yang ZiQian" class="img-fluid rounded z-depth-1" %}
+        {% include figure.html path="assets/img/龚韵涵.jpg" title="Yunhan Gong" class="img-fluid rounded z-depth-1" zoomable=true %}
+        {% include figure.html path="assets/img/杭怡曼.jpg" title="杭怡曼" class="img-fluid rounded z-depth-1" zoomable=true %}
+        {% include figure.html path="assets/img/杨子芊.jpg" title="Yang ZiQian" class="img-fluid rounded z-depth-1" zoomable=true %}
     </div>
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.html path="assets/img/张笑丛.jpg" title="Zhang Xiaocong" class="img-fluid rounded z-depth-1" %}
-        {% include figure.html path="assets/img/孙雯萱.jpg" title="Sun Wenxuan" class="img-fluid rounded z-depth-1" %}
-        {% include figure.html path="assets/img/周煜彤.jpg" title="Zhou Yutong" class="img-fluid rounded z-depth-1" %}
+        {% include figure.html path="assets/img/张笑丛.jpg" title="Zhang Xiaocong" class="img-fluid rounded z-depth-1" zoomable=true %}
+        {% include figure.html path="assets/img/孙雯萱.jpg" title="Sun Wenxuan" class="img-fluid rounded z-depth-1" zoomable=true %}
+        {% include figure.html path="assets/img/周煜彤.jpg" title="Zhou Yutong" class="img-fluid rounded z-depth-1" zoomable=true %}
     </div>
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.html path="assets/img/吕娜娜.jpg" class="img-fluid rounded z-depth-1" %}
-        {% include figure.html path="assets/img/刘若童.jpg" title="Liu Ruotong" class="img-fluid rounded z-depth-1" %}
-        {% include figure.html path="assets/img/何梓维.jpg" title="Ziwei He" class="img-fluid rounded z-depth-1" %}
+        {% include figure.html path="assets/img/吕娜娜.jpg" class="img-fluid rounded z-depth-1" zoomable=true %}
+        {% include figure.html path="assets/img/刘若童.jpg" title="Liu Ruotong" class="img-fluid rounded z-depth-1" zoomable=true %}
+        {% include figure.html path="assets/img/何梓维.jpg" title="Ziwei He" class="img-fluid rounded z-depth-1" zoomable=true %}
     </div>
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.html path="assets/img/朱征宇.jpg" title="Zhu Zhengyu" class="img-fluid rounded z-depth-1" %}
-        {% include figure.html path="assets/img/周俊一.jpg" title="ZHOU JUNYI" class="img-fluid rounded z-depth-1" %}
+        {% include figure.html path="assets/img/朱征宇.jpg" title="Zhu Zhengyu" class="img-fluid rounded z-depth-1" zoomable=true %}
+        {% include figure.html path="assets/img/周俊一.jpg" title="ZHOU JUNYI" class="img-fluid rounded z-depth-1" zoomable=true %}
     </div>
 </div>
 

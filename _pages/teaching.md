@@ -21,6 +21,7 @@ Before teaching in the School of Foreign Languages, Shanghai Jiao Tong Universit
 - Transmedial Studies of Literature (FL4327)
 - Comparative Studies of World Literary Currents (FL4330)
 - Research Project on Comparative Literature (FL4411)
+- Classic Reading and Interpretation (FL2356)
 - Euro-American Modernist Literature and Art (ART1134)
 - Spoken English (Intermediate) (FL1121)
 - College English (FL3201)
